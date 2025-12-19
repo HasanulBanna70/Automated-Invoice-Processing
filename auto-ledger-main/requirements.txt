@@ -1,0 +1,6 @@
+imap-tools
+google-generativeai
+gspread
+oauth2client
+pdf2image
+Pillow
