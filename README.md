@@ -1,4 +1,4 @@
-# Automated Invoice Processing & Financial ETL Pipeline
+# Automated Invoice Processing 
 
 A  Python automation pipeline that eliminates manual data entry for expense tracking. This tool integrates **Gmail (IMAP)**, **Google Gemini AI**, and **Google Sheets** to automatically extract, structure, and save financial data from invoice attachments.
 
@@ -116,4 +116,5 @@ python main.py
 *The script will scan the inbox, identify new receipts, process them via Gemini, and update the spreadsheet logs.*
 
 ---
+
 
