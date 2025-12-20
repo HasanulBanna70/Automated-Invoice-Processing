@@ -1,0 +1,30 @@
+# --- Security (NEVER COMMIT THESE) ---
+# Google Service Account Credentials
+credentials.json
+client_secret.json
+
+# Environment variables (API Keys & Passwords)
+.env
+
+# --- Python Internals (Junk Files) ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+# Common names for virtual env folders
+venv/
+env/
+.venv/
+
+# --- Logs ---
+# Your application logs
+app.log
+*.log
+
+# --- OS Generated Files ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
